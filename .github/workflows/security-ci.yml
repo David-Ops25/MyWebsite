@@ -1,0 +1,35 @@
+name: Security CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  validate-and-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build CSS
+        run: npm run build:css
+
+      - name: Lint HTML
+        run: npx --yes htmlhint "**/*.html"
+
+      - name: Lint JavaScript syntax
+        run: node --check script.js
+
+      - name: Dependency vulnerability scan
+        run: npm audit --audit-level=high

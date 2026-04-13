@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://github-readme-stats.vercel.app https://github-readme-streak-stats.herokuapp.com data:; connect-src 'self' https://api.github.com; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests" />
+  <meta name="description" content="David Angyu portfolio - DevOps, DevSecOps, and DevSecAI engineer focused on secure automation, cloud infrastructure, and resilient delivery pipelines." />
+  <meta name="keywords" content="David Angyu, DevOps Engineer, DevSecOps, DevSecAI, Cloud Engineer, Kubernetes, Terraform, CI/CD, Cybersecurity" />
+  <meta name="author" content="David Angyu" />
+  <meta property="og:title" content="David Angyu | DevOps • DevSecOps • DevSecAI" />
+  <meta property="og:description" content="Security-first cloud engineering portfolio showcasing real DevOps and DevSecOps projects." />
+  <meta property="og:type" content="website" />
+  <title>David Angyu | DevOps • DevSecOps • DevSecAI Engineer</title>
+  <link rel="preconnect" href="https://api.github.com" />
+  <link rel="preconnect" href="https://github-readme-stats.vercel.app" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body class="text-slate-100 antialiased selection:bg-sky-400/30">
+  <header class="fixed top-0 inset-x-0 z-50 glass">
+    <nav class="max-w-6xl mx-auto px-4 md:px-6 py-3 flex items-center justify-between" aria-label="Main navigation">
+      <a href="#home" class="font-bold tracking-wide text-neon-blue">David Angyu</a>
+      <div class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-sky-400 transition">About</a>
+        <a href="#skills" class="hover:text-sky-400 transition">Skills</a>
+        <a href="#projects" class="hover:text-sky-400 transition">Projects</a>
+        <a href="#insights" class="hover:text-sky-400 transition">Insights</a>
+        <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
+      </div>
+      <button id="themeToggle" class="px-3 py-1.5 rounded-lg neon-border text-sm hover:shadow-glow transition" aria-label="Toggle light and dark mode">
+        Toggle Theme
+      </button>
+    </nav>
+  </header>
+
+  <main class="pt-24">
+    <section id="home" class="max-w-6xl mx-auto px-4 md:px-6 py-16 section-glow">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div class="fade-in">
+          <p class="text-neon-purple font-medium mb-2">DevOps | DevSecOps | DevSecAI Engineer</p>
+          <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">David Angyu</h1>
+          <p class="text-lg text-slate-300 mb-7 max-w-xl">
+            I engineer delivery platforms where code ships fast, infrastructure scales predictably, and security is enforced before production ever sees risk.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#projects" class="px-5 py-3 rounded-xl bg-neon-blue text-slate-900 font-semibold hover:opacity-90 transition">View Projects</a>
+            <a href="#contact" class="px-5 py-3 rounded-xl glass neon-border hover:shadow-glow transition">Contact Me</a>
+            <a href="https://github.com/David-Ops25" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-slate-800/70 border border-slate-600 hover:border-violet-400 transition">GitHub Profile</a>
+          </div>
+        </div>
+        <div class="fade-in glass rounded-2xl p-6 shadow-glow">
+          <h2 class="text-xl font-semibold mb-4 text-neon-green">CI/CD Security Pipeline</h2>
+          <div class="space-y-4 text-sm">
+            <div class="flex items-center gap-3"><span class="pipeline-node"></span><span>Code Commit & Policy Checks</span></div>
+            <div class="pipeline-line"></div>
+            <div class="flex items-center gap-3"><span class="pipeline-node"></span><span>SAST, Secrets Scan, IaC Validation</span></div>
+            <div class="pipeline-line"></div>
+            <div class="flex items-center gap-3"><span class="pipeline-node"></span><span>Container Hardening & Artifact Signing</span></div>
+            <div class="pipeline-line"></div>
+            <div class="flex items-center gap-3"><span class="pipeline-node"></span><span>Controlled Deployment to Cloud/K8s</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="max-w-6xl mx-auto px-4 md:px-6 py-14 fade-in">
+      <div class="glass rounded-2xl p-8 section-glow">
+        <h2 class="text-2xl font-bold mb-4">About Me</h2>
+        <p class="text-slate-300 leading-relaxed">
+          I focus on building secure-by-design delivery systems across cloud and container platforms, combining automation, infrastructure-as-code, and governance to reduce operational risk. My work emphasizes repeatable CI/CD workflows, resilient cloud architecture, and policy-driven controls. I am also actively deepening my DevSecAI specialization, with attention on securing AI delivery pipelines, managing LLM-related risks, and deploying AI workloads with production-grade guardrails.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="max-w-6xl mx-auto px-4 md:px-6 py-14">
+      <h2 class="text-2xl font-bold mb-8 fade-in">Core Skills</h2>
+      <div class="grid md:grid-cols-3 gap-5">
+        <article class="glass rounded-2xl p-6 fade-in">
+          <h3 class="font-semibold text-neon-blue mb-3">DevOps</h3>
+          <div class="flex flex-wrap gap-2 text-sm">
+            <span class="px-3 py-1 rounded-full bg-slate-800">Docker</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">Kubernetes</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">CI/CD</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">Terraform</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">AWS</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">Azure</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">GCP</span>
+          </div>
+        </article>
+        <article class="glass rounded-2xl p-6 fade-in">
+          <h3 class="font-semibold text-neon-purple mb-3">DevSecOps</h3>
+          <div class="flex flex-wrap gap-2 text-sm">
+            <span class="px-3 py-1 rounded-full bg-slate-800">SAST</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">DAST</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">Secrets Mgmt</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">Container Security</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">Policy as Code</span>
+          </div>
+        </article>
+        <article class="glass rounded-2xl p-6 fade-in">
+          <h3 class="font-semibold text-neon-green mb-3">DevSecAI</h3>
+          <div class="flex flex-wrap gap-2 text-sm">
+            <span class="px-3 py-1 rounded-full bg-slate-800">AI Pipeline Security</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">LLM Risk Controls</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">Secure AI Deployment</span>
+            <span class="px-3 py-1 rounded-full bg-slate-800">Model Governance</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="max-w-6xl mx-auto px-4 md:px-6 py-14">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-8">
+        <h2 class="text-2xl font-bold fade-in">Featured GitHub Projects</h2>
+        <a href="https://github.com/David-Ops25?tab=repositories" target="_blank" rel="noopener noreferrer" class="text-sm text-neon-blue hover:underline">View all repositories</a>
+      </div>
+      <div id="projectsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      <p id="projectsStatus" class="text-sm text-slate-400 mt-4"></p>
+    </section>
+
+    <section id="case-studies" class="max-w-6xl mx-auto px-4 md:px-6 py-14">
+      <h2 class="text-2xl font-bold mb-8 fade-in">Case Studies</h2>
+      <div id="caseStudies" class="grid lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <section id="github-activity" class="max-w-6xl mx-auto px-4 md:px-6 py-14">
+      <h2 class="text-2xl font-bold mb-8 fade-in">GitHub Activity</h2>
+      <div class="grid lg:grid-cols-2 gap-5">
+        <div class="glass rounded-2xl p-4 fade-in">
+          <img class="w-full rounded-lg" alt="GitHub stats card for David Angyu" src="https://github-readme-stats.vercel.app/api?username=David-Ops25&show_icons=true&theme=tokyonight&hide_border=true" loading="lazy" />
+        </div>
+        <div class="glass rounded-2xl p-4 fade-in">
+          <img class="w-full rounded-lg" alt="GitHub contribution streak card for David Angyu" src="https://github-readme-streak-stats.herokuapp.com/?user=David-Ops25&theme=tokyonight&hide_border=true" loading="lazy" />
+        </div>
+      </div>
+      <p class="text-sm text-slate-400 mt-4 fade-in">Public activity indicators are shown through GitHub profile cards and repository momentum.</p>
+    </section>
+
+    <section id="certifications" class="max-w-6xl mx-auto px-4 md:px-6 py-14">
+      <h2 class="text-2xl font-bold mb-8 fade-in">Certifications & Tooling</h2>
+      <div class="grid md:grid-cols-2 gap-5">
+        <div class="glass rounded-2xl p-6 fade-in">
+          <h3 class="font-semibold mb-4 text-neon-blue">Target Certifications</h3>
+          <ul class="space-y-2 text-slate-300 list-disc pl-5">
+            <li>AWS Certified DevOps Engineer - Professional</li>
+            <li>Certified Kubernetes Administrator (CKA)</li>
+            <li>HashiCorp Terraform Associate</li>
+            <li>Certified Cloud Security Professional (CCSP)</li>
+          </ul>
+        </div>
+        <div class="glass rounded-2xl p-6 fade-in">
+          <h3 class="font-semibold mb-4 text-neon-purple">Toolbelt</h3>
+          <div class="grid grid-cols-3 gap-3 text-center text-sm">
+            <span class="px-3 py-2 bg-slate-800 rounded-lg">GitHub Actions</span>
+            <span class="px-3 py-2 bg-slate-800 rounded-lg">Jenkins</span>
+            <span class="px-3 py-2 bg-slate-800 rounded-lg">ArgoCD</span>
+            <span class="px-3 py-2 bg-slate-800 rounded-lg">Trivy</span>
+            <span class="px-3 py-2 bg-slate-800 rounded-lg">SonarQube</span>
+            <span class="px-3 py-2 bg-slate-800 rounded-lg">Vault</span>
+            <span class="px-3 py-2 bg-slate-800 rounded-lg">Prometheus</span>
+            <span class="px-3 py-2 bg-slate-800 rounded-lg">Grafana</span>
+            <span class="px-3 py-2 bg-slate-800 rounded-lg">Falco</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="insights" class="max-w-6xl mx-auto px-4 md:px-6 py-14">
+      <h2 class="text-2xl font-bold mb-8 fade-in">Insights</h2>
+      <div class="grid md:grid-cols-3 gap-5">
+        <article class="glass rounded-2xl p-6 fade-in">
+          <h3 class="font-semibold mb-3">Securing CI/CD Pipelines End-to-End</h3>
+          <p class="text-sm text-slate-300">A practical blueprint for shifting security controls left without slowing deployments.</p>
+        </article>
+        <article class="glass rounded-2xl p-6 fade-in">
+          <h3 class="font-semibold mb-3">DevSecOps Controls That Scale</h3>
+          <p class="text-sm text-slate-300">Policy-as-code, signed artifacts, and secrets hygiene in high-change environments.</p>
+        </article>
+        <article class="glass rounded-2xl p-6 fade-in">
+          <h3 class="font-semibold mb-3">The Rise of DevSecAI in Production</h3>
+          <p class="text-sm text-slate-300">Security guardrails for AI model lifecycle management and LLM-enabled systems.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="terminal" class="max-w-6xl mx-auto px-4 md:px-6 py-14">
+      <h2 class="text-2xl font-bold mb-8 fade-in">Interactive Terminal</h2>
+      <div class="glass rounded-2xl p-6 fade-in">
+        <div class="mb-4">
+          <label for="terminalInput" class="text-sm text-slate-300">Try: <code>whoami</code>, <code>skills</code>, <code>projects</code></label>
+          <input id="terminalInput" aria-label="Terminal command input" class="w-full mt-2 px-4 py-2 rounded-lg bg-slate-900 border border-slate-700 focus:outline-none focus:border-sky-400" placeholder="Type a command..." />
+        </div>
+        <div id="terminalOutput" class="bg-black/60 rounded-lg p-4 min-h-28 text-sm text-slate-200 font-mono" aria-live="polite">
+          <p class="terminal-line">security profile initialized</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="max-w-6xl mx-auto px-4 md:px-6 py-14">
+      <h2 class="text-2xl font-bold mb-8 fade-in">Contact</h2>
+      <div class="grid lg:grid-cols-2 gap-6">
+        <div class="glass rounded-2xl p-6 fade-in">
+          <p class="mb-3">Email: <a href="mailto:angyu84@gmail.com" class="text-neon-blue hover:underline">angyu84@gmail.com</a></p>
+          <p class="mb-3">LinkedIn: <a href="https://linkedin.com/in/david-samaila-angyu-26821ba2" target="_blank" rel="noopener noreferrer" class="text-neon-blue hover:underline">david-samaila-angyu-26821ba2</a></p>
+          <p>GitHub: <a href="https://github.com/David-Ops25" target="_blank" rel="noopener noreferrer" class="text-neon-blue hover:underline">David-Ops25</a></p>
+        </div>
+        <form id="contactForm" class="glass rounded-2xl p-6 space-y-3 fade-in" aria-label="Contact form">
+          <label class="block text-sm">Name
+            <input id="contactName" type="text" class="mt-1 w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700" aria-label="Your name" />
+          </label>
+          <label class="block text-sm">Email
+            <input id="contactEmail" type="email" class="mt-1 w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700" aria-label="Your email address" />
+          </label>
+          <label class="block text-sm">Message
+            <textarea id="contactMessage" rows="4" class="mt-1 w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700" aria-label="Your message"></textarea>
+          </label>
+          <button type="submit" class="px-5 py-2 rounded-lg bg-neon-blue text-slate-900 font-semibold hover:opacity-90">Send Message</button>
+          <p id="contactNotice" class="text-xs text-slate-400" aria-live="polite">Privacy notice: this form is frontend-only and does not store or transmit personal data.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 py-6 mt-8">
+    <div class="max-w-6xl mx-auto px-4 md:px-6 text-sm text-slate-400 flex flex-wrap items-center justify-between gap-2">
+      <p>&copy; <span id="year"></span> David Angyu. Built for secure cloud delivery excellence. No personal data is persisted on this site.</p>
+      <a href="#home" class="hover:text-sky-400">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

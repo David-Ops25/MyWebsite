@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at 20% 20%, #0d1b2a 0%, #080c16 45%, #04060c 100%);
+}
+
+.glass {
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.neon-border {
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.section-glow {
+  position: relative;
+  overflow: hidden;
+}
+
+.section-glow::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.14), transparent 70%);
+  top: -100px;
+  right: -100px;
+  pointer-events: none;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.terminal-line::before {
+  content: "$ ";
+  color: #34d399;
+}
+
+.pipeline-node {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #38bdf8;
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.7);
+  animation: pulse 1.8s infinite;
+}
+
+.pipeline-line {
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(90deg, #38bdf8, #a78bfa);
+  position: relative;
+  overflow: hidden;
+}
+
+.pipeline-line::after {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: -25%;
+  width: 25%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.8);
+  filter: blur(2px);
+  animation: scan 2.5s linear infinite;
+}
+
+.text-neon-blue {
+  color: #38bdf8;
+}
+
+.text-neon-purple {
+  color: #a78bfa;
+}
+
+.text-neon-green {
+  color: #34d399;
+}
+
+.bg-neon-blue {
+  background-color: #38bdf8;
+}
+
+.shadow-glow {
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.25);
+}
+
+@keyframes scan {
+  to {
+    left: 100%;
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 0.75;
+  }
+}

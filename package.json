@@ -1,0 +1,28 @@
+{
+  "name": "mywebsite",
+  "version": "1.0.0",
+  "description": "Security-first static portfolio for DevOps, DevSecOps, and DevSecAI with live GitHub project data.",
+  "main": "script.js",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./assets/input.css -o ./assets/styles.css --minify",
+    "lint:html": "npx --yes htmlhint \"**/*.html\"",
+    "lint:js": "node --check script.js",
+    "security:audit": "npm audit --audit-level=high"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/David-Ops25/MyWebsite.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/David-Ops25/MyWebsite/issues"
+  },
+  "homepage": "https://github.com/David-Ops25/MyWebsite#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "tailwindcss": "^4.2.2"
+  }
+}
